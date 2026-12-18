@@ -1,0 +1,357 @@
+{
+ "crepes/Mordjane": {
+  "name": "Mordjane",
+  "section": "Crêpes",
+  "price": 350
+ },
+ "crepes/Mordjane Bueno": {
+  "name": "Mordjane Bueno",
+  "section": "Crêpes",
+  "price": 400
+ },
+ "crepes/Nutella": {
+  "name": "Nutella",
+  "section": "Crêpes",
+  "price": 450
+ },
+ "crepes/Fruit": {
+  "name": "Fruit",
+  "section": "Crêpes",
+  "price": 500
+ },
+ "crepes/Dubai": {
+  "name": "Dubai",
+  "section": "Crêpes",
+  "price": 700
+ },
+ "crepes/Spaghetti": {
+  "name": "Spaghetti",
+  "section": "Crêpes",
+  "price": 600
+ },
+ "gaufres/Confiture": {
+  "name": "Confiture",
+  "section": "Gaufres",
+  "price": 300
+ },
+ "gaufres/Mordjane": {
+  "name": "Mordjane",
+  "section": "Gaufres",
+  "price": 400
+ },
+ "gaufres/Mordjane Bueno": {
+  "name": "Mordjane Bueno",
+  "section": "Gaufres",
+  "price": 400
+ },
+ "gaufres/Miel": {
+  "name": "Miel",
+  "section": "Gaufres",
+  "price": 450
+ },
+ "gaufres/Nutella": {
+  "name": "Nutella",
+  "section": "Gaufres",
+  "price": 600
+ },
+ "gaufres/Dubai": {
+  "name": "Dubai",
+  "section": "Gaufres",
+  "price": 600
+ },
+ "pancakes/Miel": {
+  "name": "Miel",
+  "section": "Pancakes",
+  "price": 300
+ },
+ "pancakes/Nutella": {
+  "name": "Nutella",
+  "section": "Pancakes",
+  "price": 400
+ },
+ "pancakes/Fruit": {
+  "name": "Fruit",
+  "section": "Pancakes",
+  "price": 450
+ },
+ "bubble/Nutella": {
+  "name": "Nutella",
+  "section": "Bubble waffles",
+  "price": 450
+ },
+ "bubble/Fruit": {
+  "name": "Fruit",
+  "section": "Bubble waffles",
+  "price": 500
+ },
+ "bubble/Ice cream": {
+  "name": "Ice cream",
+  "section": "Bubble waffles",
+  "price": 600
+ },
+ "boxes/Classique": {
+  "name": "Classique",
+  "section": "Boxes",
+  "price": 400
+ },
+ "boxes/Chocolat": {
+  "name": "Chocolat",
+  "section": "Boxes",
+  "price": 500
+ },
+ "boxes/Fruit": {
+  "name": "Fruit",
+  "section": "Boxes",
+  "price": 600
+ },
+ "chef/Crêpe spécial": {
+  "name": "Crêpe spécial",
+  "section": "Choix du chef",
+  "price": 700
+ },
+ "chef/Gaufre spécial": {
+  "name": "Gaufre spécial",
+  "section": "Choix du chef",
+  "price": 700
+ },
+ "chef/Pancake spécial": {
+  "name": "Pancake spécial",
+  "section": "Choix du chef",
+  "price": 700
+ },
+ "chef/Waffle spécial": {
+  "name": "Waffle spécial",
+  "section": "Choix du chef",
+  "price": 700
+ },
+ "chef/Box spécial": {
+  "name": "Box spécial",
+  "section": "Choix du chef",
+  "price": 700
+ },
+ "sup/Chocolat": {
+  "name": "Chocolat",
+  "section": "Suppléments",
+  "price": 200
+ },
+ "sup/Fruit": {
+  "name": "Fruit",
+  "section": "Suppléments",
+  "price": 100
+ },
+ "sup/Fruit sec": {
+  "name": "Fruit sec",
+  "section": "Suppléments",
+  "price": 200
+ },
+ "sup/Perle de fruit": {
+  "name": "Perle de fruit",
+  "section": "Suppléments",
+  "price": 200
+ },
+ "sup/Boule de glace": {
+  "name": "Boule de glace",
+  "section": "Suppléments",
+  "price": 150
+ },
+ "sup/Marshmello": {
+  "name": "Marshmello",
+  "section": "Suppléments",
+  "price": 150
+ },
+ "drinks/Espresso": {
+  "name": "Espresso",
+  "section": "Boissons chaudes",
+  "price": 120
+ },
+ "drinks/Chocolat chaud": {
+  "name": "Chocolat chaud",
+  "section": "Boissons chaudes",
+  "price": 200
+ },
+ "drinks/Lipton Tea": {
+  "name": "Lipton Tea",
+  "section": "Boissons chaudes",
+  "price": 200
+ },
+ "drinks/Macchiato": {
+  "name": "Macchiato",
+  "section": "Boissons chaudes",
+  "price": 300
+ },
+ "drinks/Cappuccino": {
+  "name": "Cappuccino",
+  "section": "Boissons chaudes",
+  "price": 300
+ },
+ "drinks/Café Latte": {
+  "name": "Café Latte",
+  "section": "Boissons chaudes",
+  "price": 350
+ },
+ "drinks/Iced Americano": {
+  "name": "Iced Americano",
+  "section": "Boissons froides",
+  "price": 300
+ },
+ "drinks/Iced Latte": {
+  "name": "Iced Latte",
+  "section": "Boissons froides",
+  "price": 350
+ },
+ "drinks/Affogato": {
+  "name": "Affogato",
+  "section": "Boissons froides",
+  "price": 400
+ },
+ "drinks/Dalgona": {
+  "name": "Dalgona",
+  "section": "Boissons froides",
+  "price": 500
+ },
+ "drinks/Classic Iced Tea": {
+  "name": "Classic Iced Tea",
+  "section": "Ice Tea",
+  "price": 200
+ },
+ "drinks/Iced Citron": {
+  "name": "Iced Citron",
+  "section": "Ice Tea",
+  "price": 250
+ },
+ "drinks/Iced Fraise": {
+  "name": "Iced Fraise",
+  "section": "Ice Tea",
+  "price": 250
+ },
+ "drinks/Iced Passion": {
+  "name": "Iced Passion",
+  "section": "Ice Tea",
+  "price": 250
+ },
+ "drinks/Iced Menthe": {
+  "name": "Iced Menthe",
+  "section": "Ice Tea",
+  "price": 250
+ },
+ "drinks/Iced Coco": {
+  "name": "Iced Coco",
+  "section": "Ice Tea",
+  "price": 250
+ },
+ "drinks/Blue Curaçao": {
+  "name": "Blue Curaçao",
+  "section": "Ice Tea",
+  "price": 250
+ },
+ "drinks/Classic Mojito": {
+  "name": "Classic Mojito",
+  "section": "Mojito",
+  "price": 350
+ },
+ "drinks/Blue Mojito": {
+  "name": "Blue Mojito",
+  "section": "Mojito",
+  "price": 450
+ },
+ "drinks/Red Mojito": {
+  "name": "Red Mojito",
+  "section": "Mojito",
+  "price": 450
+ },
+ "drinks/Fruit Mojito": {
+  "name": "Fruit Mojito",
+  "section": "Mojito",
+  "price": 550
+ },
+ "drinks/Matcha Latte": {
+  "name": "Matcha Latte",
+  "section": "Matcha",
+  "price": 600
+ },
+ "drinks/Matcha Passion": {
+  "name": "Matcha Passion",
+  "section": "Matcha",
+  "price": 600
+ },
+ "drinks/Matcha Fraise": {
+  "name": "Matcha Fraise",
+  "section": "Matcha",
+  "price": 600
+ },
+ "drinks/Vanilla": {
+  "name": "Vanilla",
+  "section": "Milkshakes",
+  "price": 450
+ },
+ "drinks/Caramel": {
+  "name": "Caramel",
+  "section": "Milkshakes",
+  "price": 450
+ },
+ "drinks/Fraise": {
+  "name": "Fraise",
+  "section": "Milkshakes",
+  "price": 500
+ },
+ "drinks/Banane": {
+  "name": "Banane",
+  "section": "Milkshakes",
+  "price": 500
+ },
+ "drinks/Bar Chocolat": {
+  "name": "Bar Chocolat",
+  "section": "Milkshakes",
+  "price": 600
+ },
+ "drinks/Mordjane": {
+  "name": "Mordjane",
+  "section": "Milkshakes",
+  "price": 500
+ },
+ "drinks/Florida": {
+  "name": "Florida",
+  "section": "Cocktails",
+  "price": 500
+ },
+ "drinks/Rio": {
+  "name": "Rio",
+  "section": "Cocktails",
+  "price": 500
+ },
+ "drinks/Bleu Lagune": {
+  "name": "Bleu Lagune",
+  "section": "Cocktails",
+  "price": 550
+ },
+ "drinks/Bora Bora": {
+  "name": "Bora Bora",
+  "section": "Cocktails",
+  "price": 550
+ },
+ "drinks/Bahama Mama": {
+  "name": "Bahama Mama",
+  "section": "Cocktails",
+  "price": 600
+ },
+ "drinks/Pina Colada": {
+  "name": "Pina Colada",
+  "section": "Cocktails",
+  "price": 650
+ },
+ "drinks/Hawaii": {
+  "name": "Hawaii",
+  "section": "Cocktails",
+  "price": 550
+ },
+ "drinks/Fleur d’Amour": {
+  "name": "Fleur d’Amour",
+  "section": "Cocktails",
+  "price": 650
+ },
+ "drinks/Pink Lady": {
+  "name": "Pink Lady",
+  "section": "Cocktails",
+  "price": 700
+ }
+}
